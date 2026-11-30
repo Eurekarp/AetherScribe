@@ -10,7 +10,7 @@
       "Utility"
     ],
     "AcceptsFeedback": true,
-    "AssemblyVersion": "1.17.1.0",
+    "AssemblyVersion": "1.19.1.0",
     "InternalName": "AetherScribe",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/Eurekarp/AetherScribe",
@@ -22,7 +22,7 @@
     "TestingChangelog": null,
     "IsTestingExclusive": false,
     "IconUrl": "https://raw.githubusercontent.com/Eurekarp/AetherScribe/main/images/icon.png",
-    "LastUpdate": "1795790197",
+    "LastUpdate": "1796046469",
     "IsHide": false
   }
 ]
